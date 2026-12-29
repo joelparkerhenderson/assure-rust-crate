@@ -3,6 +3,7 @@ name = "assertable"
 version = "3.0.0"
 authors = ["Joel Parker Henderson <joel@joelparkerhenderson.com>"]
 edition = "2018"
+rust-version = "1.99"
 description = "Assertable: macros for Rust runtime checks using `assert…!`, `assume…!`, `assure…!`"
 readme = "README.md"
 repository = "https://github.com/joelparkerhenderson/assertable-rust-crate/"
